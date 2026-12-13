@@ -20,7 +20,7 @@ Inspired by Muhammad Zulali's [xj-scanner](https://github.com/MZULALI/xj-scanner
 ## Try it now, no car needed
 
 ```sh
-git clone https://github.com/jbecher728/AI-Automotive-Computer && cd AI-Automotive-Computer
+git clone https://github.com/harborapps/AI-Automotive-Computer && cd AI-Automotive-Computer
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m aac.cli --sim demo        # unlock, lights, remote start, stop, lock on a simulated car
 ```
