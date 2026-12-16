@@ -37,3 +37,5 @@ sudo systemctl enable --now aac
 ```
 
 6. Add the tunnel from [connect-ai.md](connect-ai.md) as a second service.
+
+7. Optional: add a mic and speaker and talk to the car. See [voice.md](voice.md).
