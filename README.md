@@ -102,6 +102,7 @@ The computer side adds more checks: start/stop/clear-codes ask you first, igniti
 5. **Bench-test before the car:** power it from a 12 V supply and click every relay from the web panel at `http://aac.local/`.
 6. **Copy `aac.example.yaml` to `aac.yaml`**, set `box.url` and `box.token`, then run `python -m aac.cli status`.
 7. **Connect your AI.** [docs/connect-ai.md](docs/connect-ai.md) covers Claude Desktop, Claude Code, ChatGPT, Grok and others.
+8. **Optional: talk to it.** Add a mic and speaker to the in-car computer and run `python -m aac.voice` ([docs/voice.md](docs/voice.md)). "Emergency stop" works by voice, and starting the engine needs your spoken yes.
 
 Or open this repo in Claude Code or Codex and say **"Help me build this for my car."** [AGENTS.md](AGENTS.md) walks the agent through it with you.
 

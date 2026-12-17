@@ -1,0 +1,4 @@
+# Optional: talk to the car (python -m aac.voice). Needs a mic and speaker.
+# On Raspberry Pi OS / Ubuntu first: sudo apt install portaudio19-dev
+-r requirements.txt
+pipecat-ai[anthropic,ollama,local,silero,whisper,piper]>=1.18,<2

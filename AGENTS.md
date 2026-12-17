@@ -8,6 +8,7 @@ This repo lets an AI use a real car through an ESP32 relay box (`firmware/aac_es
 |---|---|
 | Build it for their car | [.claude/skills/build/SKILL.md](.claude/skills/build/SKILL.md) |
 | Connect an AI to it | [docs/connect-ai.md](docs/connect-ai.md) |
+| Talk to the car by voice | [docs/voice.md](docs/voice.md) (`aac/voice.py`, Pipecat) |
 | Add their ECU (MegaSquirt, Holley, Haltech, Speeduino, rusEFI...) | `python -m aac.build`, then `build/SETUP.md`. New ECU type: [connectors/README.md](connectors/README.md) |
 | Change the code | "Developing" below |
 
@@ -35,6 +36,7 @@ for t in logic can; do g++ -std=c++17 -Wall -Wextra -Werror -I firmware/aac_esp3
 .venv/bin/python -m aac.server --sim                                         # MCP over stdio, simulated car
 ```
 
+- `aac/voice.py`: the Pipecat voice agent. Its `VoiceGuard` (emergency-stop phrase, spoken-yes check) is tested in `tests/test_voice.py` without Pipecat.
 - `aac/car.py`: what every tool does, plus the policy and audit log. `aac/server.py` only registers the tools.
 - `aac/box.py`: ESP32 HTTP client. `aac/sim.py`: the Python port of `logic.h`, plus a pretend car.
 - `aac/can/`: `core.py` (port of `can_logic.h`), backends in `__init__.py` (`box`, `python-can`, `sim`), `simbus.py` (simulated car bus with ECUs), `obd.py`, `analysis.py` (capture, diff, DBC).
